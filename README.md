@@ -56,12 +56,12 @@
 
 <br>
 
-- I'm working on myself and my skills
-- I wish to collaborate with mentors to learn.
-- I am currently learning whatever the hell piques my curiosity.
-- Reading documentation. . .
-- I like free open source.
-- I can learn new things very fast - A sponge, Rapid, Trainable. 
+- I run a recursive self improvement loop on myself.
+- I wish to collaborate with mentors to learn more.
+- I learn what feels interesting to me.
+- I support the open source movement.
+- I have insane grasping power.
+- Driven by Curiosity, Honor and Morality.
 
 <br>
 
