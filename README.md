@@ -34,7 +34,7 @@
 
 
 
-### Self-Taught Full Stack + Systems Developer
+### Self-Taught Full Stack + AI Engineer
 
 ![Profile Views](https://komarev.com/ghpvc/?username=VrajVed)
 
